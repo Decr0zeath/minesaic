@@ -1,0 +1,412 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-29T12:00:00Z",
+  "title": "Design System: Minesaic",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Chart Paper",
+        "canonical": "oklch(98.5% 0.003 106.4)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#262626",
+          "#454545",
+          "#666665",
+          "#898988",
+          "#aeaead",
+          "#d1d1cf",
+          "#eeeeed"
+        ]
+      },
+      "table": {
+        "role": "neutral",
+        "displayName": "Table Grey",
+        "canonical": "oklch(94.4% 0.004 121.6)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#262626",
+          "#454544",
+          "#666665",
+          "#898988",
+          "#adaeac",
+          "#d0d1cf",
+          "#eeefec"
+        ]
+      },
+      "fabric": {
+        "role": "neutral",
+        "displayName": "Unworked Fabric",
+        "canonical": "oklch(88.1% 0.009 134.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#262726",
+          "#444544",
+          "#656764",
+          "#888a86",
+          "#acafaa",
+          "#ced2cc",
+          "#ecf0ea"
+        ]
+      },
+      "tint": {
+        "role": "neutral",
+        "displayName": "Hover Tint",
+        "canonical": "oklch(91.8% 0.007 132.4)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#262626",
+          "#454544",
+          "#656665",
+          "#888a87",
+          "#acafab",
+          "#cfd2cd",
+          "#edefeb"
+        ]
+      },
+      "ink": {
+        "role": "primary",
+        "displayName": "Charcoal Ink",
+        "canonical": "oklch(26.7% 0.011 254.0)",
+        "tonalRamp": [
+          "#090b0f",
+          "#23272c",
+          "#42454a",
+          "#63666a",
+          "#87898c",
+          "#acaeb0",
+          "#d0d1d2",
+          "#eeeeef"
+        ]
+      },
+      "rule": {
+        "role": "primary",
+        "displayName": "Rule Charcoal",
+        "canonical": "oklch(36.5% 0.012 253.0)",
+        "tonalRamp": [
+          "#090b0f",
+          "#23272c",
+          "#41464b",
+          "#62666c",
+          "#86898e",
+          "#abaeb1",
+          "#cfd1d3",
+          "#edeef0"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Fine Line Grey",
+        "canonical": "oklch(78.3% 0.009 247.9)",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#252728",
+          "#434547",
+          "#646669",
+          "#868a8d",
+          "#aaaeb3",
+          "#cdd1d6",
+          "#ebeff3"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Pencil Grey",
+        "canonical": "oklch(49.7% 0.013 252.2)",
+        "tonalRamp": [
+          "#090b0e",
+          "#23272b",
+          "#41464b",
+          "#61676e",
+          "#858a90",
+          "#aaaeb3",
+          "#ced1d5",
+          "#eceff2"
+        ]
+      },
+      "on-ink-muted": {
+        "role": "neutral",
+        "displayName": "Band Grey",
+        "canonical": "oklch(84.6% 0.007 247.9)",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#262627",
+          "#444546",
+          "#646668",
+          "#87898c",
+          "#abaeb2",
+          "#cdd1d5",
+          "#ebeff2"
+        ]
+      },
+      "floss-red": {
+        "role": "secondary",
+        "displayName": "Floss Red (circle)",
+        "canonical": "oklch(55.3% 0.186 21.4)",
+        "tonalRamp": [
+          "#240000",
+          "#50000b",
+          "#811220",
+          "#b52936",
+          "#db575b",
+          "#f78988",
+          "#ffb5b2",
+          "#ffd9d6"
+        ]
+      },
+      "floss-blue": {
+        "role": "secondary",
+        "displayName": "Floss Blue (triangle)",
+        "canonical": "oklch(49.1% 0.144 256.4)",
+        "tonalRamp": [
+          "#00082a",
+          "#002455",
+          "#0c4385",
+          "#2865b4",
+          "#598bce",
+          "#88b0e8",
+          "#b4d3ff",
+          "#d9f1ff"
+        ]
+      },
+      "floss-green": {
+        "role": "secondary",
+        "displayName": "Floss Green (square)",
+        "canonical": "oklch(52.8% 0.126 152.1)",
+        "tonalRamp": [
+          "#001101",
+          "#003111",
+          "#025428",
+          "#1b7941",
+          "#529c68",
+          "#84be93",
+          "#b1debc",
+          "#d6f9de"
+        ]
+      },
+      "floss-violet": {
+        "role": "secondary",
+        "displayName": "Floss Violet (diamond)",
+        "canonical": "oklch(48.3% 0.155 311.1)",
+        "tonalRamp": [
+          "#160024",
+          "#370f4c",
+          "#5c2978",
+          "#8148a3",
+          "#a172bf",
+          "#c29ddb",
+          "#e1c4f5",
+          "#fae5ff"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "brand": {
+        "displayName": "Brand",
+        "purpose": "The name in the header band only; 22px under 900px."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Panel section headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Root size and field values."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Legends, field labels, button text, key rows; hints and the cell readout use the same size at 400 in Pencil Grey."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Ruled-table column heads and the prototype tag."
+      },
+      "numeral-tally": {
+        "displayName": "Tally numeral",
+        "purpose": "Stitched and mistakes counts in the panel."
+      },
+      "numeral-chart": {
+        "displayName": "Chart numeral",
+        "purpose": "Cell numbers and margin runs at 0.85 of the cell size; clues 0.72 below 900px; roomy-cell numbers 0.75 beside their floss symbol."
+      },
+      "numeral-index": {
+        "displayName": "Index numeral",
+        "purpose": "Indexes 10/20/30/40 at each heavy 10-cell rule, in Pencil Grey."
+      }
+    },
+    "shadows": [
+      {
+        "name": "paper-on-table",
+        "value": "0 1px 2px rgb(34 38 43 / 0.08), 0 10px 28px -14px rgb(34 38 43 / 0.3)",
+        "purpose": "The chart sheet only."
+      },
+      {
+        "name": "paper-halo",
+        "value": "0 0 0 2px var(--paper)",
+        "purpose": "Separates the selected key row's swatch from its ink fill."
+      },
+      {
+        "name": "cursor-double",
+        "value": "inset 0 0 0 1px var(--paper), 0 0 0 1px var(--paper)",
+        "purpose": "Paper edges on both sides of the 2px ink keyboard cursor."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The finish view transition only."
+      },
+      {
+        "name": "finish-board",
+        "value": "800ms",
+        "purpose": "Board glides to its picture position on finish (view transition group 'board')."
+      },
+      {
+        "name": "finish-root",
+        "value": "450ms",
+        "purpose": "Clues and margins cross-fade away on finish."
+      },
+      {
+        "name": "mistake-flash",
+        "value": "900ms steps(1, end)",
+        "purpose": "Wrong move frame: two frames, no easing, then hidden."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "skip view transition",
+        "purpose": "prefers-reduced-motion applies the finish instantly."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "narrow",
+        "value": "max-width: 899px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Button",
+      "kind": "button",
+      "refersTo": "button",
+      "description": "Default printed control: paper fill, 1px ink border, bold label.",
+      "html": "<button class=\"ds-button\">New seed</button>",
+      "css": ".ds-button { display: inline-flex; align-items: center; justify-content: center; min-height: 36px; padding: 0 14px; border: 1px solid var(--ink, #22262b); border-radius: 2px; background: var(--paper, #fafaf8); color: var(--ink, #22262b); font: 700 15px/1.45 'Atkinson Hyperlegible Next', system-ui, sans-serif; cursor: pointer; } .ds-button:hover { background: var(--tint, #e2e5e0); } .ds-button:focus-visible { outline: 2px solid var(--ink, #22262b); outline-offset: 2px; } .ds-button:disabled { opacity: 0.45; cursor: not-allowed; }"
+    },
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Ink-filled action for starting a puzzle or confirming a restart.",
+      "html": "<button class=\"ds-button-primary\">Start</button>",
+      "css": ".ds-button-primary { display: inline-flex; align-items: center; justify-content: center; min-height: 36px; padding: 0 14px; border: 1px solid var(--ink, #22262b); border-radius: 2px; background: var(--ink, #22262b); color: var(--paper, #fafaf8); font: 700 15px/1.45 'Atkinson Hyperlegible Next', system-ui, sans-serif; cursor: pointer; } .ds-button-primary:hover { background: var(--rule, #3a3f45); } .ds-button-primary:focus-visible { outline: 2px solid var(--ink, #22262b); outline-offset: 2px; }"
+    },
+    {
+      "name": "Header Band",
+      "kind": "nav",
+      "refersTo": "header-band",
+      "description": "64px charcoal band: brand with prototype tag, puzzle facts, New puzzle alone at the far right.",
+      "html": "<header class=\"ds-band\"><div class=\"ds-brand\">Minesaic <span class=\"ds-tag\">prototype</span></div><dl class=\"ds-facts\"><dd class=\"ds-facts-lead\">Demo picture</dd><dd>50 × 50</dd><dd>4 colors</dd></dl><button class=\"ds-on-band\">New puzzle</button></header>",
+      "css": ".ds-band { display: flex; align-items: center; gap: 32px; min-height: 64px; padding: 0 32px; background: var(--ink, #22262b); color: var(--paper, #fafaf8); font: 400 15px/1.45 'Atkinson Hyperlegible Next', system-ui, sans-serif; } .ds-brand { display: flex; align-items: center; gap: 10px; font-size: 26px; font-weight: 800; letter-spacing: -0.02em; } .ds-tag { padding: 1px 8px; border: 1px solid var(--on-ink-muted, #c9cdd1); border-radius: 2px; color: var(--on-ink-muted, #c9cdd1); font-size: 12px; font-weight: 700; } .ds-facts { display: flex; gap: 4px 22px; margin: 0; color: var(--on-ink-muted, #c9cdd1); font-size: 14px; } .ds-facts dd { margin: 0; } .ds-facts-lead { color: var(--paper, #fafaf8); font-weight: 700; } .ds-on-band { margin-left: auto; min-height: 36px; padding: 0 14px; border: 1px solid var(--paper, #fafaf8); border-radius: 2px; background: transparent; color: var(--paper, #fafaf8); font: inherit; font-weight: 700; cursor: pointer; } .ds-on-band:hover { background: var(--rule, #3a3f45); } .ds-on-band:focus-visible { outline: 2px solid var(--paper, #fafaf8); outline-offset: 2px; }"
+    },
+    {
+      "name": "Segmented Control",
+      "kind": "chip",
+      "refersTo": "segment",
+      "description": "Radio choices drawn as one ruled strip; the checked segment inverts to ink, a disabled one drops to 40%.",
+      "html": "<fieldset class=\"ds-seg\"><legend>Tool</legend><div class=\"ds-segs\"><label><input type=\"radio\" name=\"ds-tool\" checked><span>Reveal</span></label><label><input type=\"radio\" name=\"ds-tool\"><span>Stitch</span></label></div></fieldset>",
+      "css": ".ds-seg { margin: 0; padding: 0; border: 0; font: 400 15px/1.45 'Atkinson Hyperlegible Next', system-ui, sans-serif; color: var(--ink, #22262b); } .ds-seg legend { margin-bottom: 6px; padding: 0; font-size: 14px; font-weight: 700; } .ds-segs { display: flex; border: 1px solid var(--ink, #22262b); background: var(--paper, #fafaf8); } .ds-segs label { position: relative; flex: 1; } .ds-segs input { position: absolute; inset: 0; margin: 0; opacity: 0; cursor: pointer; } .ds-segs span { display: block; padding: 8px 6px; border-left: 1px solid var(--ink, #22262b); font-size: 14px; font-weight: 700; text-align: center; } .ds-segs label:first-child span { border-left: 0; } .ds-segs label:hover input:not(:checked) + span { background: var(--tint, #e2e5e0); } .ds-segs input:checked + span { background: var(--ink, #22262b); color: var(--paper, #fafaf8); } .ds-segs input:focus-visible + span { position: relative; z-index: 1; outline: 2px solid var(--ink, #22262b); outline-offset: 2px; } .ds-segs .is-disabled span { opacity: 0.4; } .ds-segs .is-disabled input { cursor: not-allowed; }"
+    },
+    {
+      "name": "Floss Key",
+      "kind": "custom",
+      "refersTo": "key-row",
+      "description": "Signature ruled table that is the palette: symbol swatch, floss name with keycap, stitches left; the selected row inverts to ink.",
+      "html": "<div class=\"ds-key\"><div class=\"ds-key-head\"><span>Floss</span><span></span><span class=\"ds-num\">Left</span></div><button class=\"ds-key-row is-selected\"><span class=\"ds-swatch\" style=\"background:#c8323f\"><svg viewBox=\"0 0 10 10\" width=\"14\" height=\"14\" fill=\"currentColor\"><circle cx=\"5\" cy=\"5\" r=\"3.6\"/></svg></span><span>Red <kbd class=\"ds-kbd\">1</kbd></span><span class=\"ds-num\">212</span></button><button class=\"ds-key-row\"><span class=\"ds-swatch\" style=\"background:#1f5fb0\"><svg viewBox=\"0 0 10 10\" width=\"14\" height=\"14\" fill=\"currentColor\"><path d=\"M5 1.2 9.2 8.6H.8Z\"/></svg></span><span>Blue <kbd class=\"ds-kbd\">2</kbd></span><span class=\"ds-num\">87</span></button><button class=\"ds-key-row\"><span class=\"ds-swatch\" style=\"background:#1e7f45\"><svg viewBox=\"0 0 10 10\" width=\"14\" height=\"14\" fill=\"currentColor\"><rect x=\"1.6\" y=\"1.6\" width=\"6.8\" height=\"6.8\"/></svg></span><span>Green <kbd class=\"ds-kbd\">3</kbd></span><span class=\"ds-num\">140</span></button><button class=\"ds-key-row\"><span class=\"ds-swatch\" style=\"background:#7a3e9d\"><svg viewBox=\"0 0 10 10\" width=\"14\" height=\"14\" fill=\"currentColor\"><path d=\"M5 .6 9.4 5 5 9.4.6 5Z\"/></svg></span><span>Violet <kbd class=\"ds-kbd\">4</kbd></span><span class=\"ds-num\">33</span></button></div>",
+      "css": ".ds-key { width: 320px; border: 1px solid var(--rule, #3a3f45); background: var(--paper, #fafaf8); color: var(--ink, #22262b); font-family: 'Atkinson Hyperlegible Next', system-ui, sans-serif; } .ds-key-head, .ds-key-row { display: grid; grid-template-columns: 56px 1fr 64px; align-items: center; } .ds-key-head { padding: 6px 12px; border-bottom: 1px solid var(--line, #b4b9be); color: var(--muted, #5d636a); font-size: 12px; font-weight: 700; } .ds-key-row { width: 100%; padding: 8px 12px; border: 0; border-bottom: 1px solid var(--line, #b4b9be); background: none; color: inherit; font-family: inherit; font-size: 15px; font-weight: 700; line-height: 1.45; text-align: left; cursor: pointer; } .ds-key-row:last-child { border-bottom: 0; } .ds-key-row:hover { background: var(--tint, #e2e5e0); } .ds-key-row.is-selected { background: var(--ink, #22262b); color: var(--paper, #fafaf8); } .ds-key-row.is-selected .ds-swatch { box-shadow: 0 0 0 2px var(--paper, #fafaf8); } .ds-key-row:focus-visible { outline: 2px solid var(--ink, #22262b); outline-offset: 2px; } .ds-swatch { display: grid; place-items: center; width: 28px; height: 28px; color: #fff; } .ds-num { font-family: 'Atkinson Hyperlegible Mono', ui-monospace, monospace; font-variant-numeric: tabular-nums; text-align: right; } .ds-kbd { display: inline-block; min-width: 1.6em; margin-left: 6px; padding: 0 0.35em; border: 1px solid var(--line, #b4b9be); border-bottom-width: 2px; border-radius: 3px; background: var(--paper, #fafaf8); color: var(--ink, #22262b); font: 700 11px/1.5 'Atkinson Hyperlegible Mono', ui-monospace, monospace; text-align: center; } .ds-key-row.is-selected .ds-kbd { border-color: var(--muted, #5d636a); background: var(--rule, #3a3f45); color: var(--paper, #fafaf8); }"
+    },
+    {
+      "name": "Field",
+      "kind": "input",
+      "refersTo": "field-input",
+      "description": "Bold label above a 38px paper input with a 1px ink border; the seed field is set in Mono.",
+      "html": "<label class=\"ds-field\">Seed<input type=\"text\" value=\"ed912da57a2e76bd\"></label>",
+      "css": ".ds-field { display: flex; flex-direction: column; gap: 6px; font: 700 14px/1.45 'Atkinson Hyperlegible Next', system-ui, sans-serif; color: var(--ink, #22262b); } .ds-field input { min-height: 38px; padding: 0 10px; border: 1px solid var(--ink, #22262b); border-radius: 2px; background: var(--paper, #fafaf8); color: inherit; font: 400 15px/1.45 'Atkinson Hyperlegible Mono', ui-monospace, monospace; } .ds-field input:focus-visible { outline: 2px solid var(--ink, #22262b); outline-offset: 2px; }"
+    },
+    {
+      "name": "Chart Cells",
+      "kind": "custom",
+      "refersTo": "chart-sheet",
+      "description": "A strip of chart cells on the paper sheet: unworked fabric, revealed paper with a floss number, stitched floss with its white symbol, and a heavy rule every 10 cells.",
+      "html": "<div class=\"ds-sheet\"><div class=\"ds-cells\"><span class=\"ds-c\"></span><span class=\"ds-c r\"></span><span class=\"ds-c r\" style=\"color:#c8323f\">2</span><span class=\"ds-c r\" style=\"color:#1f5fb0\">1</span><span class=\"ds-c st\" style=\"background-color:#c8323f\"><svg viewBox=\"0 0 10 10\"><circle cx=\"5\" cy=\"5\" r=\"3.4\"/></svg></span><span class=\"ds-c st\" style=\"background-color:#1f5fb0\"><svg viewBox=\"0 0 10 10\"><path d=\"M5 1.3 9 8.5H1Z\"/></svg></span><span class=\"ds-c st\" style=\"background-color:#1e7f45\"><svg viewBox=\"0 0 10 10\"><rect x=\"1.9\" y=\"1.9\" width=\"6.2\" height=\"6.2\"/></svg></span><span class=\"ds-c st\" style=\"background-color:#7a3e9d\"><svg viewBox=\"0 0 10 10\"><path d=\"M5 .8 9.2 5 5 9.2.8 5Z\"/></svg></span><span class=\"ds-c\"></span><span class=\"ds-c heavy\"></span><span class=\"ds-c r\" style=\"color:#1e7f45\">3</span><span class=\"ds-c\"></span></div></div>",
+      "css": ".ds-sheet { display: inline-block; padding: 18px; border: 1px solid var(--rule, #3a3f45); background: var(--paper, #fafaf8); box-shadow: 0 1px 2px rgb(34 38 43 / 0.08), 0 10px 28px -14px rgb(34 38 43 / 0.3); } .ds-cells { display: grid; grid-template-columns: repeat(12, 22px); grid-auto-rows: 22px; gap: 1px; border: 2px solid var(--rule, #3a3f45); background: var(--line, #b4b9be); cursor: crosshair; } .ds-c { display: grid; place-items: center; background: var(--fabric, #d5d9d3); font: 700 18px/1 'Atkinson Hyperlegible Mono', ui-monospace, monospace; } .ds-c.r { background: var(--paper, #fafaf8); } .ds-c.st svg { width: 70%; height: 70%; fill: #fff; } .ds-c.heavy { box-shadow: 2px 0 0 var(--rule, #3a3f45); } .ds-c:hover { outline: 2px solid var(--ink, #22262b); outline-offset: 1px; }"
+    },
+    {
+      "name": "Keycap",
+      "kind": "custom",
+      "refersTo": "keycap",
+      "description": "Printed keyboard hint used in the help list and on key rows.",
+      "html": "<span class=\"ds-keys\"><kbd class=\"ds-kbd2\">Space</kbd> use your tool, <kbd class=\"ds-kbd2\">X</kbd> reveal, <kbd class=\"ds-kbd2\">F</kbd> stitch</span>",
+      "css": ".ds-keys { font: 400 14px/1.6 'Atkinson Hyperlegible Next', system-ui, sans-serif; color: var(--ink, #22262b); } .ds-kbd2 { display: inline-block; min-width: 1.6em; padding: 0 0.35em; border: 1px solid var(--line, #b4b9be); border-bottom-width: 2px; border-radius: 3px; background: var(--paper, #fafaf8); color: var(--ink, #22262b); font: 700 0.8em/1.5 'Atkinson Hyperlegible Mono', ui-monospace, monospace; text-align: center; }"
+    },
+    {
+      "name": "Cell Readout",
+      "kind": "custom",
+      "refersTo": "readout",
+      "description": "The cell under the pointer or cursor in words, with its floss symbol and name; a panel block on desktop, under the board below 900px.",
+      "html": "<p class=\"ds-readout\"><strong>Row 5, column 14</strong>: safe, 5 <span class=\"ds-tone4\"><svg viewBox=\"0 0 10 10\" width=\"11\" height=\"11\"><path d=\"M5 .6 9.4 5 5 9.4.6 5Z\"/></svg> violet</span> around</p>",
+      "css": ".ds-readout { margin: 0; min-height: 2.9em; color: var(--muted, #5d636a); font: 400 14px/1.45 'Atkinson Hyperlegible Next', system-ui, sans-serif; font-variant-numeric: tabular-nums; } .ds-readout strong { color: var(--ink, #22262b); } .ds-readout svg { fill: currentColor; vertical-align: -1px; } .ds-tone4 { color: var(--floss-4, #7a3e9d); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Printed Cross-Stitch Chart",
+    "overview": "The board is a printed cross-stitch pattern laid on a table. A sheet of near-white chart paper carries a 50x50 grid with fine grey cell lines and charcoal heavy rules every ten cells; the clue runs sit in the chart's margins like a pattern's counting aids. Each mine color is a floss with its own printed symbol, and the floss key in the side panel is the palette, the legend and the stitch count at once. Everything around the chart is ink on paper: one charcoal header band, ruled tables, square-cornered controls with 1px ink borders.\n\nThe world is dense and quiet on purpose. Two thousand five hundred cells have to stay countable, so the chrome is neutral and nearly colorless, and the four saturated flosses carry almost all the color on screen. Type is Atkinson Hyperlegible throughout, with its Mono cut for every numeral, because the job is reading small numbers for a long time.\n\nIt refuses the grey bevelled Minesweeper tile and the pastel puzzle-app card grid. Finishing a chart lifts the grid, numbers and margins away and leaves only the stitched picture.",
+    "keyCharacteristics": [
+      "Chart paper on a pale grey table; one charcoal ink for band, text and heavy rules.",
+      "Four saturated flosses, each locked to a symbol (circle, triangle, square, diamond).",
+      "Heavy rules every 10 cells, carried into the clue margins, with index numbers at each rule.",
+      "Selection is shown by inversion: ink fill, paper text.",
+      "Square corners (2px at most on controls), 1px ink borders, ruled rather than boxed groupings.",
+      "Monospaced tabular numerals for every count, clue and index."
+    ],
+    "rules": [
+      {
+        "name": "The Floss Is a Symbol Rule",
+        "body": "A floss color never travels alone. Wherever it marks meaning (stitched cell, key swatch, margin run, readout, dock button, roomy-cell number), its shape travels with it. Color is never the only signal. At 16px cells and up every revealed number prints its floss symbol beside it; at smaller sizes the cell readout names the hovered or cursor cell with its symbol and floss name, so a non-color signal exists at every cell size.",
+        "section": "colors"
+      },
+      {
+        "name": "The Flosses Are for the Chart Rule",
+        "body": "Floss color is spent on chart meaning, plus Floss Red for errors and loss. The chrome stays paper, table and ink; no floss is used as decoration.",
+        "section": "colors"
+      },
+      {
+        "name": "The Every Numeral Is Mono Rule",
+        "body": "Every number a player counts or compares (cell numbers, clue runs, stitches left, mistakes, zoom, seed, rule indexes) is set in Atkinson Hyperlegible Mono with tabular figures. Column heads over numbers may stay in the sans.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Sheet Rule",
+        "body": "Only the chart casts a shadow. Panels, controls and status boxes are ruled, never lifted.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do pair every floss color with its symbol (circle red, triangle blue, square green, diamond violet) wherever it carries meaning.",
+      "Do draw heavy rules every 10 cells in Rule Charcoal and carry them into the clue margins.",
+      "Do show selection by inverting to ink fill and paper text (segments, key rows, primary actions; paper on ink in the dock).",
+      "Do set every counted numeral in Atkinson Hyperlegible Mono with tabular figures.",
+      "Do separate panel groups with 1px Fine Line rules, and keep controls at 1px ink borders with corners of 2px or less.",
+      "Do keep the chart sheet the only shadowed object on the table.",
+      "Do keep floss hex values in styles.css, palette.ts and the symbol URIs in sync."
+    ],
+    "donts": [
+      "Don't use the grey bevelled Minesweeper tile or a pastel card grid for the board or its controls.",
+      "Don't let color be the only signal for a floss, a state or an error.",
+      "Don't spend floss color on chrome decoration; the band, panel and controls stay paper, table and ink.",
+      "Don't wrap panel groups in shadowed or rounded cards.",
+      "Don't ease the mistake flash; it is two frames and gone."
+    ]
+  }
+}

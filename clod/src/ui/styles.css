@@ -1,0 +1,1259 @@
+/* Fonts are self-hosted from public/fonts (variable files: one per subset serves every weight). */
+@font-face {
+  font-family: "Atkinson Hyperlegible Next";
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url("/fonts/atkinson-hyperlegible-next-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Atkinson Hyperlegible Next";
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url("/fonts/atkinson-hyperlegible-next-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Atkinson Hyperlegible Mono";
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url("/fonts/atkinson-hyperlegible-mono-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Atkinson Hyperlegible Mono";
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url("/fonts/atkinson-hyperlegible-mono-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+:root {
+  color-scheme: light;
+  /* Chart paper and its table */
+  --paper: #fafaf8;
+  --table: #ecedea;
+  --fabric: #d5d9d3; /* unworked (hidden) cells */
+  --tint: #e2e5e0; /* hover on paper */
+  /* Ink */
+  --ink: #22262b;
+  --rule: #3a3f45; /* heavy rules every 10 cells */
+  --line: #b4b9be; /* fine cell lines */
+  --muted: #5d636a;
+  --on-ink-muted: #c9cdd1;
+  /* Flosses: keep in sync with src/ui/palette.ts */
+  --floss-1: #c8323f;
+  --floss-2: #1f5fb0;
+  --floss-3: #1e7f45;
+  --floss-4: #7a3e9d;
+  /* Chart symbols, white, for stitched cells */
+  --sym-1: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Ccircle cx='5' cy='5' r='3.4' fill='%23fff'/%3E%3C/svg%3E");
+  --sym-2: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M5 1.3 9 8.5H1Z' fill='%23fff'/%3E%3C/svg%3E");
+  --sym-3: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Crect x='1.9' y='1.9' width='6.2' height='6.2' fill='%23fff'/%3E%3C/svg%3E");
+  --sym-4: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M5 .8 9.2 5 5 9.2.8 5Z' fill='%23fff'/%3E%3C/svg%3E");
+  /* A revealed mine: struck through */
+  --strike: linear-gradient(to top right, transparent calc(50% - 2px), var(--ink) calc(50% - 2px) calc(50% - 0.7px), var(--paper) calc(50% - 0.7px) calc(50% + 0.7px), var(--ink) calc(50% + 0.7px) calc(50% + 2px), transparent calc(50% + 2px));
+  /* Floss symbols in their own color, printed beside numbers on roomy cells */
+  --mark-1: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Ccircle cx='5' cy='5' r='3.6' fill='%23c8323f'/%3E%3C/svg%3E");
+  --mark-2: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M5 1.2 9.2 8.6H.8Z' fill='%231f5fb0'/%3E%3C/svg%3E");
+  --mark-3: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Crect x='1.6' y='1.6' width='6.8' height='6.8' fill='%231e7f45'/%3E%3C/svg%3E");
+  --mark-4: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M5 .6 9.4 5 5 9.4.6 5Z' fill='%237a3e9d'/%3E%3C/svg%3E");
+  --chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5 11 1.5' fill='none' stroke='%2322262b' stroke-width='1.6'/%3E%3C/svg%3E");
+
+  --sans: "Atkinson Hyperlegible Next", system-ui, sans-serif;
+  --mono: "Atkinson Hyperlegible Mono", ui-monospace, monospace;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--table);
+  color: var(--ink);
+  font: 400 15px/1.45 var(--sans);
+  scrollbar-color: var(--rule) var(--table);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+::selection {
+  background: var(--floss-2);
+  color: #fff;
+}
+
+:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+h2 {
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: -0.005em;
+  line-height: 1.25;
+  margin: 0 0 10px;
+}
+
+kbd {
+  display: inline-block;
+  min-width: 1.6em;
+  padding: 0 0.35em;
+  border: 1px solid var(--line);
+  border-bottom-width: 2px;
+  border-radius: 3px;
+  background: var(--paper);
+  color: var(--ink);
+  font: 700 0.8em/1.5 var(--mono);
+  text-align: center;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* ---------- Header band ---------- */
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.band {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  min-height: 64px;
+  padding: 0 32px;
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.band :focus-visible {
+  outline-color: var(--paper);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+
+.tag {
+  padding: 1px 8px;
+  border: 1px solid var(--on-ink-muted);
+  border-radius: 2px;
+  color: var(--on-ink-muted);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 22px;
+  min-width: 0;
+  margin: 0;
+  color: var(--on-ink-muted);
+  font-size: 14px;
+}
+
+.facts dd {
+  margin: 0;
+  white-space: nowrap;
+}
+
+.facts div:first-child dd {
+  color: var(--paper);
+  font-weight: 700;
+}
+
+/* ---------- Buttons ---------- */
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 0 14px;
+  border: 1px solid var(--ink);
+  border-radius: 2px;
+  background: var(--paper);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.button:hover:not(:disabled) {
+  background: var(--tint);
+}
+
+.button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.button.is-primary {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.button.is-primary:hover:not(:disabled) {
+  background: var(--rule);
+}
+
+.button.is-wide {
+  width: 100%;
+  min-height: 44px;
+}
+
+/* New puzzle stands alone at the far end of the band. */
+.button.on-band {
+  margin-left: auto;
+  border-color: var(--paper);
+  background: transparent;
+  color: var(--paper);
+}
+
+.button.on-band:hover:not(:disabled) {
+  background: var(--rule);
+}
+
+/* ---------- Layout ---------- */
+
+.work {
+  flex: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 360px;
+  align-items: start;
+  gap: 40px;
+  width: 100%;
+  max-width: 1680px;
+  margin-inline: auto;
+  padding: 28px 40px 40px;
+}
+
+.stage {
+  min-width: 0;
+  overflow: auto;
+}
+
+.stage-inner.is-waiting {
+  opacity: 0.45;
+  pointer-events: none;
+}
+
+.stage-note {
+  margin: 0;
+  padding: 40px 0;
+  color: var(--muted);
+  font-size: 16px;
+}
+
+.panel {
+  position: sticky;
+  top: 16px;
+  max-height: calc(100vh - 32px);
+  overflow: auto;
+  padding-right: 6px;
+}
+
+.block {
+  padding: 18px 0;
+  border-top: 1px solid var(--line);
+}
+
+.block:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.hint {
+  max-width: 60ch;
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.error {
+  margin: 10px 0 0;
+  color: var(--floss-1);
+  font-weight: 700;
+}
+
+/* ---------- Segmented control (radio buttons in one ruled strip) ---------- */
+
+.segmented {
+  min-width: 0;
+  margin: 0 0 14px;
+  padding: 0;
+  border: 0;
+}
+
+.block > .segmented:last-of-type {
+  margin-bottom: 0;
+}
+
+.segmented legend {
+  margin-bottom: 6px;
+  padding: 0;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.segments {
+  display: flex;
+  border: 1px solid var(--ink);
+  background: var(--paper);
+}
+
+.segments label {
+  position: relative;
+  flex: 1;
+}
+
+.segments input {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.segments span {
+  display: block;
+  padding: 8px 6px;
+  border-left: 1px solid var(--ink);
+  font-size: 14px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.segments label:first-child span {
+  border-left: 0;
+}
+
+.segments label:hover input:not(:checked) + span {
+  background: var(--tint);
+}
+
+.segments input:checked + span {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.segments .is-disabled span {
+  opacity: 0.4;
+}
+
+.segments .is-disabled input {
+  cursor: not-allowed;
+}
+
+.segments input:focus-visible + span {
+  position: relative;
+  z-index: 1;
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+/* ---------- Floss key (a ruled table; rows are the palette) ---------- */
+
+.key {
+  border: 1px solid var(--rule);
+  background: var(--paper);
+}
+
+.key-head,
+.key-row {
+  display: grid;
+  grid-template-columns: 56px 1fr 64px;
+  align-items: center;
+}
+
+.key-head .num {
+  font-family: var(--sans);
+}
+
+.key-head {
+  padding: 6px 12px;
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.key-row {
+  width: 100%;
+  padding: 8px 12px;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: none;
+  font-size: 15px;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+}
+
+.key-row:last-child {
+  border-bottom: 0;
+}
+
+.key-row:hover {
+  background: var(--tint);
+}
+
+.key-row.is-selected {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.key-row.is-selected kbd {
+  border-color: var(--muted);
+  background: var(--rule);
+  color: var(--paper);
+}
+
+.key-row kbd {
+  margin-left: 6px;
+  font-size: 11px;
+  vertical-align: 1px;
+}
+
+.num {
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.swatch {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  color: #fff;
+}
+
+.key-row.is-selected .swatch {
+  box-shadow: 0 0 0 2px var(--paper);
+}
+
+.swatch .symbol,
+.run .symbol,
+.dock .symbol {
+  fill: currentColor;
+  flex: none;
+}
+
+.f1.swatch,
+.f1.dock-floss {
+  background: var(--floss-1);
+}
+.f2.swatch,
+.f2.dock-floss {
+  background: var(--floss-2);
+}
+.f3.swatch,
+.f3.dock-floss {
+  background: var(--floss-3);
+}
+.f4.swatch,
+.f4.dock-floss {
+  background: var(--floss-4);
+}
+
+/* ---------- Tally, status, zoom ---------- */
+
+.tally {
+  display: flex;
+  gap: 32px;
+  margin: 0;
+}
+
+.tally dt {
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.tally dd {
+  margin: 0;
+  font: 700 20px/1.2 var(--mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tally dd span {
+  color: var(--muted);
+  font: 400 14px var(--sans);
+}
+
+.status {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border: 1px solid var(--ink);
+  background: var(--paper);
+}
+
+.status p {
+  margin: 0 0 10px;
+  font-weight: 700;
+}
+
+.status.is-lost {
+  border-color: var(--floss-1);
+}
+
+.zoom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 14px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.zoom-buttons {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.zoom-buttons .button {
+  width: 36px;
+  padding: 0;
+  font-size: 18px;
+}
+
+.zoom output {
+  min-width: 5ch;
+  font-family: var(--mono);
+  text-align: center;
+}
+
+/* ---------- Form ---------- */
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 14px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.field input[type="number"] {
+  appearance: textfield;
+  -moz-appearance: textfield;
+}
+
+.field input[type="number"]::-webkit-inner-spin-button,
+.field input[type="number"]::-webkit-outer-spin-button {
+  margin: 0;
+  -webkit-appearance: none;
+}
+
+.field select,
+.field input[type="number"] {
+  min-height: 38px;
+  padding: 0 10px;
+  border: 1px solid var(--ink);
+  border-radius: 2px;
+  background: var(--paper);
+  font-weight: 400;
+}
+
+/* After the shared rule above, so the drawn chevron wins without !important. */
+.field select {
+  appearance: none;
+  padding-right: 34px;
+  background: var(--paper) var(--chevron) right 12px center / 12px 8px no-repeat;
+}
+
+.field input[type="file"] {
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.field input[type="file"]::file-selector-button {
+  margin-right: 10px;
+  padding: 6px 12px;
+  border: 1px solid var(--ink);
+  border-radius: 2px;
+  background: var(--paper);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.seed-row {
+  display: flex;
+  gap: 8px;
+}
+
+.seed-row input {
+  flex: 1;
+  min-width: 0;
+  font-family: var(--mono);
+}
+
+.confirm {
+  padding: 12px;
+  border: 1px solid var(--ink);
+  background: var(--paper);
+}
+
+.confirm p {
+  margin: 0 0 10px;
+  font-weight: 700;
+}
+
+.confirm-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.keys {
+  display: grid;
+  gap: 8px;
+  margin: 12px 0 0;
+  padding: 0;
+  font-size: 14px;
+  list-style: none;
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.dev-solve {
+  margin-top: 12px;
+}
+
+.check input {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: var(--ink);
+}
+
+/* ---------- The chart ---------- */
+
+.chart {
+  display: grid;
+  grid-template-columns: auto auto;
+  grid-template-rows: auto auto;
+  padding: 18px;
+  border: 1px solid var(--rule);
+  background: var(--paper);
+  box-shadow:
+    0 1px 2px rgb(34 38 43 / 0.08),
+    0 10px 28px -14px rgb(34 38 43 / 0.3);
+}
+
+.margin {
+  position: relative;
+  display: grid;
+  gap: 1px;
+}
+
+/* When the board scrolls (phones, big zoom), the clues stay in view. */
+.corner,
+.margin {
+  z-index: 2;
+  background: var(--paper);
+}
+
+.corner {
+  position: sticky;
+  top: 0;
+  left: 0;
+  z-index: 3;
+}
+
+.margin.cols {
+  position: sticky;
+  top: 0;
+}
+
+.margin.rows {
+  position: sticky;
+  left: 0;
+}
+
+/* The 2px offsets match the board's 2px border, so clues line up with their cells. */
+.cols {
+  grid-template-columns: repeat(var(--w), var(--cell));
+  padding: 0 2px 6px;
+}
+
+.rows {
+  grid-template-rows: repeat(var(--h), var(--cell));
+  padding: 2px 6px 0 0;
+}
+
+.clue {
+  display: flex;
+  font: 700 calc(var(--cell) * 0.85) / 1 var(--mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.clue.col {
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 3px;
+  padding-top: 4px;
+}
+
+.clue.row {
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.6em;
+  padding-left: 6px;
+}
+
+.clue.is-hot {
+  background: var(--tint);
+}
+
+.run {
+  display: flex;
+  align-items: center;
+  gap: 1px;
+}
+
+.clue.col .run {
+  flex-direction: column;
+  gap: 1px;
+}
+
+.run.f1 {
+  color: var(--floss-1);
+}
+.run.f2 {
+  color: var(--floss-2);
+}
+.run.f3 {
+  color: var(--floss-3);
+}
+.run.f4 {
+  color: var(--floss-4);
+}
+
+/* Two-digit runs must fit one cell's width in the column margin without touching neighbors. */
+.clue.col .run.is-wide b {
+  font-size: 0.76em;
+  letter-spacing: -0.06em;
+}
+
+.run.is-hidden,
+.run.is-empty {
+  color: var(--muted);
+}
+
+.clue.is-done .run {
+  opacity: 0.3;
+}
+
+.heavy {
+  position: absolute;
+  pointer-events: none;
+}
+
+.heavy-v {
+  top: 0;
+  bottom: 0;
+  left: 2px;
+  width: calc(var(--pitch) * var(--w) - 3px);
+  background: repeating-linear-gradient(to right, transparent 0 calc(var(--pitch) * 10 - 2px), var(--rule) 0 calc(var(--pitch) * 10));
+}
+
+.heavy-h {
+  top: 2px;
+  left: 0;
+  right: 0;
+  height: calc(var(--pitch) * var(--h) - 3px);
+  background: repeating-linear-gradient(to bottom, transparent 0 calc(var(--pitch) * 10 - 2px), var(--rule) 0 calc(var(--pitch) * 10));
+}
+
+.heavy-grid {
+  top: 0;
+  left: 0;
+  width: calc(var(--pitch) * var(--w) - 3px);
+  height: calc(var(--pitch) * var(--h) - 3px);
+  background:
+    repeating-linear-gradient(to right, transparent 0 calc(var(--pitch) * 10 - 2px), var(--rule) 0 calc(var(--pitch) * 10)),
+    repeating-linear-gradient(to bottom, transparent 0 calc(var(--pitch) * 10 - 2px), var(--rule) 0 calc(var(--pitch) * 10));
+}
+
+.cells {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(var(--w), var(--cell));
+  grid-auto-rows: var(--cell);
+  gap: 1px;
+  border: 2px solid var(--rule);
+  background: var(--line);
+  cursor: crosshair;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.cells:focus-visible {
+  outline-offset: 3px;
+}
+
+.c {
+  overflow: hidden;
+  background: var(--fabric);
+  font: 700 calc(var(--cell) * 0.85) / var(--cell) var(--mono);
+  text-align: center;
+}
+
+.c.r {
+  background: var(--paper);
+}
+
+.c.n1 {
+  color: var(--floss-1);
+}
+.c.n2 {
+  color: var(--floss-2);
+}
+.c.n3 {
+  color: var(--floss-3);
+}
+.c.n4 {
+  color: var(--floss-4);
+}
+
+.c.p1 {
+  background: var(--floss-1) var(--sym-1) center / 70% no-repeat;
+}
+.c.p2 {
+  background: var(--floss-2) var(--sym-2) center / 70% no-repeat;
+}
+.c.p3 {
+  background: var(--floss-3) var(--sym-3) center / 70% no-repeat;
+}
+.c.p4 {
+  background: var(--floss-4) var(--sym-4) center / 70% no-repeat;
+}
+
+.c.p1.is-mine {
+  background-image: var(--strike), var(--sym-1);
+}
+.c.p2.is-mine {
+  background-image: var(--strike), var(--sym-2);
+}
+.c.p3.is-mine {
+  background-image: var(--strike), var(--sym-3);
+}
+.c.p4.is-mine {
+  background-image: var(--strike), var(--sym-4);
+}
+.c.is-mine {
+  background-size: 100% 100%, 70%;
+}
+
+.chart.is-roomy .c.r.n1,
+.chart.is-roomy .c.r.n2,
+.chart.is-roomy .c.r.n3,
+.chart.is-roomy .c.r.n4 {
+  padding-right: 30%;
+  background-position: right 9% center;
+  background-size: 30%;
+  background-repeat: no-repeat;
+  font-size: calc(var(--cell) * 0.75);
+}
+.chart.is-roomy .c.r.n1 {
+  background-image: var(--mark-1);
+}
+.chart.is-roomy .c.r.n2 {
+  background-image: var(--mark-2);
+}
+.chart.is-roomy .c.r.n3 {
+  background-image: var(--mark-3);
+}
+.chart.is-roomy .c.r.n4 {
+  background-image: var(--mark-4);
+}
+
+/* 3. Index numbers at the heavy rules, and center marks on the frame */
+.index {
+  position: absolute;
+  color: var(--muted);
+  font: 700 11px/1 var(--mono);
+  pointer-events: none;
+}
+
+/* Desktop: index numbers sit in the chart padding, just outside the margins. */
+.index-col {
+  top: -15px;
+  transform: translateX(-50%);
+}
+
+.index-row {
+  right: calc(100% + 2px);
+  transform: translateY(-50%);
+}
+
+.center {
+  position: absolute;
+  fill: var(--muted);
+  pointer-events: none;
+}
+
+.center-top {
+  bottom: 0;
+}
+
+.center-left {
+  right: 0;
+}
+
+/* Under the chart: the cell under the pointer or cursor, in words. Color is never the only signal. */
+.board-wrap {
+  width: max-content;
+  margin-inline: auto;
+}
+
+.readout {
+  min-height: 2.9em;
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Under the board only on small screens; desktop shows it in the panel. */
+.readout.is-under {
+  display: none;
+  margin-top: 10px;
+  min-height: 1.45em;
+}
+
+.readout strong {
+  color: var(--ink);
+}
+
+.readout .symbol {
+  fill: currentColor;
+  vertical-align: -1px;
+}
+
+.tone-1 {
+  color: var(--floss-1);
+}
+.tone-2 {
+  color: var(--floss-2);
+}
+.tone-3 {
+  color: var(--floss-3);
+}
+.tone-4 {
+  color: var(--floss-4);
+}
+
+/* The answer, shown faintly (prototype tool, or after losing) */
+.c.g1 {
+  background: color-mix(in srgb, var(--floss-1) 30%, var(--fabric));
+}
+.c.g2 {
+  background: color-mix(in srgb, var(--floss-2) 30%, var(--fabric));
+}
+.c.g3 {
+  background: color-mix(in srgb, var(--floss-3) 30%, var(--fabric));
+}
+.c.g4 {
+  background: color-mix(in srgb, var(--floss-4) 30%, var(--fabric));
+}
+
+.cross {
+  position: absolute;
+  pointer-events: none;
+  background: rgb(34 38 43 / 0.08);
+}
+
+.cross-row {
+  left: 0;
+  right: 0;
+  height: var(--pitch);
+  margin-top: -1px;
+}
+
+.cross-col {
+  top: 0;
+  bottom: 0;
+  width: var(--pitch);
+  margin-left: -1px;
+}
+
+/* The keyboard cursor: a doubled outline (ink with paper on both sides). */
+.cursor,
+.flash {
+  position: absolute;
+  width: calc(var(--cell) + 6px);
+  height: calc(var(--cell) + 6px);
+  pointer-events: none;
+}
+
+.cursor {
+  border: 2px solid var(--ink);
+  box-shadow:
+    inset 0 0 0 1px var(--paper),
+    0 0 0 1px var(--paper);
+}
+
+/* A mistake: shown in two frames, then gone. No easing. */
+.flash {
+  border: 2px dashed var(--floss-1);
+  background: rgb(200 50 63 / 0.2);
+  animation: flash 900ms steps(1, end) forwards;
+}
+
+@keyframes flash {
+  to {
+    visibility: hidden;
+  }
+}
+
+/* ---------- Finishing: the grid, numbers and margins lift away, leaving the picture ---------- */
+
+/* The switch itself is instant; App wraps it in a view transition, which cross-fades the
+   clues away and glides the board from its old place to its new one. */
+
+.chart.is-finished {
+  grid-template-columns: auto;
+  grid-template-rows: auto;
+}
+
+.chart.is-finished .corner,
+.chart.is-finished .center,
+.chart.is-finished .margin,
+.chart.is-finished .heavy,
+.chart.is-finished .cross,
+.chart.is-finished .cursor {
+  display: none;
+}
+
+.chart.is-finished .cells {
+  border-color: transparent;
+  background: transparent;
+  cursor: default;
+}
+
+.chart.is-finished .cells:focus-visible {
+  outline: none;
+}
+
+.chart.is-finished .c {
+  color: transparent;
+  background-size: 0 0;
+}
+
+/* Same weight as the roomy-cell rules above, and later, so the number symbols go too. */
+.chart.is-finished .c.r.n1,
+.chart.is-finished .c.r.n2,
+.chart.is-finished .c.r.n3,
+.chart.is-finished .c.r.n4 {
+  background-image: none;
+}
+
+.cells {
+  view-transition-name: board;
+}
+
+::view-transition-group(board) {
+  animation-duration: 800ms;
+  animation-timing-function: var(--ease-out);
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 450ms;
+  animation-timing-function: var(--ease-out);
+}
+
+/* ---------- Small screens: board scrolls, tools dock at the bottom ---------- */
+
+.dock {
+  display: none;
+}
+
+@media (max-width: 899px) {
+  .tool-block,
+  .readout-block {
+    display: none;
+  }
+
+  .tool-block + .block,
+  .readout-block + .block {
+    padding-top: 0;
+    border-top: 0;
+  }
+
+  .readout.is-under {
+    display: block;
+  }
+
+  /* Small screens scroll the board, so the index numbers move inside the sticky margins
+     (a top strip and a left strip) to stay in view. */
+  .chart {
+    padding: 14px;
+  }
+
+  .cols {
+    padding-top: 16px;
+  }
+
+  .rows {
+    padding-left: 18px;
+  }
+
+  .heavy-v {
+    top: 16px;
+  }
+
+  .heavy-h {
+    left: 18px;
+  }
+
+  .index-col {
+    top: 2px;
+  }
+
+  .index-row {
+    right: auto;
+    left: 2px;
+  }
+
+  /* The bottom and right center marks sit outside the sticky layers, so they would float free. */
+  .cells > .center {
+    display: none;
+  }
+
+  /* Narrower clue margins, so more of the board shows beside the sticky row clues. */
+  .clue {
+    font-size: calc(var(--cell) * 0.72);
+  }
+
+  .clue.row {
+    gap: 0.35em;
+    padding-left: 4px;
+  }
+
+  .band {
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    padding: 12px 16px;
+  }
+
+  .brand {
+    font-size: 22px;
+  }
+
+  .facts {
+    order: 3;
+    flex-basis: 100%;
+    gap: 2px 14px;
+    font-size: 13px;
+  }
+
+  .work {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 16px 16px 104px;
+  }
+
+  .stage {
+    max-height: 70vh;
+  }
+
+  .panel {
+    position: static;
+    max-height: none;
+    overflow: visible;
+    padding-right: 0;
+  }
+
+  .dock {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 10;
+    display: flex;
+    gap: 8px;
+    padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+    background: var(--ink);
+  }
+
+  .dock button {
+    min-height: 44px;
+    border: 1px solid var(--on-ink-muted);
+    border-radius: 2px;
+    cursor: pointer;
+  }
+
+  .dock-tool {
+    flex: 1;
+    background: transparent;
+    color: var(--paper);
+    font-weight: 700;
+  }
+
+  .dock-tool.is-selected {
+    background: var(--paper);
+    color: var(--ink);
+  }
+
+  .dock-floss {
+    display: grid;
+    place-items: center;
+    width: 52px;
+    color: #fff;
+  }
+
+  .dock-floss.is-selected {
+    outline: 2px solid var(--paper);
+    outline-offset: 2px;
+  }
+
+  .dock :focus-visible {
+    outline-color: var(--paper);
+  }
+}
